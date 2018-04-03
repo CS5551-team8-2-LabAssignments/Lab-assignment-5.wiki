@@ -1,6 +1,8 @@
 **Name: Harish Chandra Jyoshi, Class ID- 09, Team 8-2**
 
-**Technical partner Details: Name: Sai Nagarjuna Kolla, Class ID- 12, Team 8-2**
+**Technical partner Details:
+
+ Name: Sai Nagarjuna Kolla, Class ID- 12, Team 8-2**
 
 **Contribution:**
 
@@ -34,7 +36,7 @@
 
 1. A Node JS Server is created that listens to the application running at localhost with port no 8080.
 
-2. Now in the javascript file where the login and register functionality is executed, the register form details are 
+2. Now in the javascript file where the login and register functionality is executed, the register form details are
 
 collected from the client and posted it to the register page.
 
